@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "id": "src_platform_level_1_http_routes_ts",
+      "label": "routes.ts",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "routes_readbody",
+      "label": "readBody()",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "routes_parsename",
+      "label": "parseName()",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L29"
+    },
+    {
+      "id": "routes_route",
+      "label": "route()",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L42"
+    },
+    {
+      "id": "routes_makeserver",
+      "label": "makeServer()",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L88"
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_platform_level_1_http_routes_ts",
+      "target": "node_http",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_http_routes_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_http_routes_ts",
+      "target": "src_platform_level_1_http_domain_deployment_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_http_routes_ts",
+      "target": "src_platform_level_1_http_domain_errors_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_http_routes_ts",
+      "target": "src_platform_level_1_http_services_deployment_service_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_http_routes_ts",
+      "target": "routes_readbody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_http_routes_ts",
+      "target": "routes_parsename",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_http_routes_ts",
+      "target": "routes_route",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_http_routes_ts",
+      "target": "routes_makeserver",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L88",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "routes_parsename",
+      "callee": "parse",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "routes_route",
+      "callee": "(() => {\n    if (method === \"POST\" && path === \"/projects\") {\n      return service.createProject(parseName(rawBody)).pipe(\n        Effect.map((p): Reply => ({ status: 201, body: p })),\n      );\n    }\n    const depMatch = path.match(/^\\/projects\\/([^/]+)\\/deployments$/);\n    if (method === \"POST\" && depMatch) {\n      return service.createDeployment(ProjectId(depMatch[1]!)).pipe(\n        Effect.map((d): Reply => ({ status: 202, body: d })),\n      );\n    }\n    const getMatch = path.match(/^\\/deployments\\/([^/]+)$/);\n    if (method === \"GET\" && getMatch) {\n      return service.getDeployment(DeploymentId(getMatch[1]!)).pipe(\n        Effect.map((d): Reply => ({ status: 200, body: d })),\n      );\n    }\n    return Effect.succeed<Reply>({ status: 404, body: { error: \"not found\" } });\n  })",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L49"
+    },
+    {
+      "caller_nid": "routes_route",
+      "callee": "pipe",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L70"
+    },
+    {
+      "caller_nid": "routes_route",
+      "callee": "catchTags",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L75"
+    },
+    {
+      "caller_nid": "routes_route",
+      "callee": "catchAll",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L84"
+    },
+    {
+      "caller_nid": "routes_makeserver",
+      "callee": "createServer",
+      "source_file": "src/platform/level-1/http/routes.ts",
+      "source_location": "L92"
+    }
+  ]
+}

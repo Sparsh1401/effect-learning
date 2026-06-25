@@ -1,0 +1,134 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_04_level2_02_usecase_service_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_projectnotfound",
+      "label": "ProjectNotFound",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_deploymentrepo",
+      "label": "DeploymentRepo",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "solution_deploymentqueue",
+      "label": "DeploymentQueue",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "solution_idgen",
+      "label": "IdGen",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "solution_createdeployment",
+      "label": "createDeployment()",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L19"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_04_level2_02_usecase_service_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_02_usecase_service_solution_ts",
+      "target": "solution_projectnotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_02_usecase_service_solution_ts",
+      "target": "solution_deploymentrepo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_02_usecase_service_solution_ts",
+      "target": "solution_deploymentqueue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_02_usecase_service_solution_ts",
+      "target": "solution_idgen",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_02_usecase_service_solution_ts",
+      "target": "solution_createdeployment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "gen",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "projectExists",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "fail",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "create",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L32"
+    },
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "offer",
+      "source_file": "exercises/04-level2/02-usecase-service/solution.ts",
+      "source_location": "L33"
+    }
+  ]
+}

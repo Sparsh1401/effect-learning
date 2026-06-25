@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_02_services_and_layers_01_first_service_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/02-services-and-layers/01-first-service/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_idgen",
+      "label": "IdGen",
+      "file_type": "code",
+      "source_file": "exercises/02-services-and-layers/01-first-service/exercise.ts",
+      "source_location": "L4"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_02_services_and_layers_01_first_service_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/02-services-and-layers/01-first-service/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_02_services_and_layers_01_first_service_exercise_ts",
+      "target": "exercise_idgen",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/02-services-and-layers/01-first-service/exercise.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

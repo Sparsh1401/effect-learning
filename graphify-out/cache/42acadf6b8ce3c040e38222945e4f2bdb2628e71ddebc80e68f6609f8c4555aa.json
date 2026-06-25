@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_03_level1_03_create_deployment_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_deploymentnotfound",
+      "label": "DeploymentNotFound",
+      "file_type": "code",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "exercise_projectnotfound",
+      "label": "ProjectNotFound",
+      "file_type": "code",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "exercise_makedeploymentstore",
+      "label": "makeDeploymentStore()",
+      "file_type": "code",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L22"
+    },
+    {
+      "id": "exercise_createdeployment",
+      "label": "createDeployment()",
+      "file_type": "code",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L29"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_03_level1_03_create_deployment_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_03_level1_03_create_deployment_exercise_ts",
+      "target": "exercise_deploymentnotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_03_level1_03_create_deployment_exercise_ts",
+      "target": "exercise_projectnotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_03_level1_03_create_deployment_exercise_ts",
+      "target": "exercise_makedeploymentstore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_03_level1_03_create_deployment_exercise_ts",
+      "target": "exercise_createdeployment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_makedeploymentstore",
+      "callee": "succeed",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "exercise_createdeployment",
+      "callee": "fail",
+      "source_file": "exercises/03-level1/03-create-deployment/exercise.ts",
+      "source_location": "L35"
+    }
+  ]
+}

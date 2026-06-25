@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_12_agent_harness_03_step_limit_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_steplimitreached",
+      "label": "StepLimitReached",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_runagent",
+      "label": "runAgent()",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_12_agent_harness_03_step_limit_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_03_step_limit_exercise_ts",
+      "target": "exercise_steplimitreached",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_03_step_limit_exercise_ts",
+      "target": "exercise_runagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_runagent",
+      "callee": "pipe",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "exercise_runagent",
+      "callee": "map",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.ts",
+      "source_location": "L20"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_10_alchemy_iac_02_resource_finalize_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/02-resource-finalize/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_makestate",
+      "label": "makeState()",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/02-resource-finalize/exercise.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "exercise_reconcile",
+      "label": "reconcile()",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/02-resource-finalize/exercise.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_10_alchemy_iac_02_resource_finalize_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/02-resource-finalize/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_02_resource_finalize_exercise_ts",
+      "target": "exercise_makestate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/02-resource-finalize/exercise.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_02_resource_finalize_exercise_ts",
+      "target": "exercise_reconcile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/02-resource-finalize/exercise.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_makestate",
+      "callee": "make",
+      "source_file": "exercises/10-alchemy-iac/02-resource-finalize/exercise.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "exercise_reconcile",
+      "callee": "update",
+      "source_file": "exercises/10-alchemy-iac/02-resource-finalize/exercise.ts",
+      "source_location": "L17"
+    }
+  ]
+}

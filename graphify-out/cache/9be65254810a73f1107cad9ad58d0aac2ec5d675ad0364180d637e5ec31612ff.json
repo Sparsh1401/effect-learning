@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_12_agent_harness_05_subagent_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_steplimitreached",
+      "label": "StepLimitReached",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_runsubagent",
+      "label": "runSubagent()",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "exercise_delegatetool",
+      "label": "delegateTool()",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L22"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_12_agent_harness_05_subagent_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_05_subagent_exercise_ts",
+      "target": "exercise_steplimitreached",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_05_subagent_exercise_ts",
+      "target": "exercise_runsubagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_05_subagent_exercise_ts",
+      "target": "exercise_delegatetool",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "exercise_delegatetool",
+      "target": "exercise_runsubagent",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_runsubagent",
+      "callee": "loop",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "exercise_delegatetool",
+      "callee": "fail",
+      "source_file": "exercises/12-agent-harness/05-subagent/exercise.ts",
+      "source_location": "L28"
+    }
+  ]
+}

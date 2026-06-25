@@ -1,0 +1,31 @@
+{
+  "name": "effect-learning",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run src",
+    "test:exercises": "vitest run exercises",
+    "format": "prettier --write .",
+    "dev": "npm run build && node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test:watch": "vitest",
+    "typecheck:course": "tsc -p tsconfig.course.json"
+  },
+  "author": "Sparsh",
+  "license": "ISC",
+  "dependencies": {
+    "@opentui/core": "^0.4.1",
+    "@opentui/react": "^0.4.1",
+    "effect": "^3.21.4",
+    "react": "^19.2.7",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "prettier": "^3.8.3",
+    "tsx": "^4.21.0",
+    "vitest": "^2.1.9"
+  }
+}

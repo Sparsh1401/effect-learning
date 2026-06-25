@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_06_level4_03_timeout_cleanup_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_buildtimedout",
+      "label": "BuildTimedOut",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_trackedbuild",
+      "label": "trackedBuild()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "exercise_runwithtimeout",
+      "label": "runWithTimeout()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_06_level4_03_timeout_cleanup_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_03_timeout_cleanup_exercise_ts",
+      "target": "exercise_buildtimedout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_03_timeout_cleanup_exercise_ts",
+      "target": "exercise_trackedbuild",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_03_timeout_cleanup_exercise_ts",
+      "target": "exercise_runwithtimeout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "exercise_runwithtimeout",
+      "target": "exercise_trackedbuild",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_runwithtimeout",
+      "callee": "pipe",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_runwithtimeout",
+      "callee": "scoped",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_runwithtimeout",
+      "callee": "timeoutFail",
+      "source_file": "exercises/06-level4/03-timeout-cleanup/exercise.ts",
+      "source_location": "L14"
+    }
+  ]
+}

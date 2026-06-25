@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_01_foundations_06_ref_counter_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/06-ref-counter/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_notfound",
+      "label": "NotFound",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/06-ref-counter/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_makestore",
+      "label": "makeStore()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/06-ref-counter/exercise.ts",
+      "source_location": "L18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_01_foundations_06_ref_counter_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/06-ref-counter/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_06_ref_counter_exercise_ts",
+      "target": "exercise_notfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/06-ref-counter/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_06_ref_counter_exercise_ts",
+      "target": "exercise_makestore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/06-ref-counter/exercise.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_makestore",
+      "callee": "succeed",
+      "source_file": "exercises/01-foundations/06-ref-counter/exercise.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "exercise_makestore",
+      "callee": "succeed",
+      "source_file": "exercises/01-foundations/06-ref-counter/exercise.ts",
+      "source_location": "L23"
+    }
+  ]
+}

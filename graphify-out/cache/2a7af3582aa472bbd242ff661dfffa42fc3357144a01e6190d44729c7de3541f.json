@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_08_rpc_managed_runtime_03_mock_client_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/03-mock-client/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_deploymentclient",
+      "label": "DeploymentClient",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/03-mock-client/exercise.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "exercise_deploymentstatussummary",
+      "label": "deploymentStatusSummary()",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/03-mock-client/exercise.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_08_rpc_managed_runtime_03_mock_client_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/03-mock-client/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_03_mock_client_exercise_ts",
+      "target": "exercise_deploymentclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/03-mock-client/exercise.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_03_mock_client_exercise_ts",
+      "target": "exercise_deploymentstatussummary",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/03-mock-client/exercise.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_deploymentstatussummary",
+      "callee": "succeed",
+      "source_file": "exercises/08-rpc-managed-runtime/03-mock-client/exercise.ts",
+      "source_location": "L15"
+    }
+  ]
+}

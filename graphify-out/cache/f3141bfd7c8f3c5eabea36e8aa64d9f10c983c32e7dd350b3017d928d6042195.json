@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_07_level5_02_readiness_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/02-readiness/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_dependencydown",
+      "label": "DependencyDown",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/02-readiness/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_dependency",
+      "label": "Dependency",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/02-readiness/exercise.ts",
+      "source_location": "L7"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_07_level5_02_readiness_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/02-readiness/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_02_readiness_exercise_ts",
+      "target": "exercise_dependencydown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/02-readiness/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_02_readiness_exercise_ts",
+      "target": "exercise_dependency",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/02-readiness/exercise.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

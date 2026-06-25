@@ -1,0 +1,133 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_01_foundations_04_catch_and_recover_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_transient",
+      "label": "Transient",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_fatal",
+      "label": "Fatal",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "solution_risky",
+      "label": "risky()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "solution_handle",
+      "label": "handle()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_01_foundations_04_catch_and_recover_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_04_catch_and_recover_solution_ts",
+      "target": "solution_transient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_04_catch_and_recover_solution_ts",
+      "target": "solution_fatal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_04_catch_and_recover_solution_ts",
+      "target": "solution_risky",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_04_catch_and_recover_solution_ts",
+      "target": "solution_handle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "solution_handle",
+      "target": "solution_risky",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_risky",
+      "callee": "fail",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "solution_risky",
+      "callee": "fail",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "solution_risky",
+      "callee": "succeed",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "solution_handle",
+      "callee": "pipe",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "solution_handle",
+      "callee": "map",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "solution_handle",
+      "callee": "catchTag",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/solution.ts",
+      "source_location": "L16"
+    }
+  ]
+}

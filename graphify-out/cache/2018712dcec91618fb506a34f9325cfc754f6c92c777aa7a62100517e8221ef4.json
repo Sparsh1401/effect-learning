@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_12_agent_harness_06_durable_session_stretch_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/06-durable-session-stretch/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_resumeagent",
+      "label": "resumeAgent()",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/06-durable-session-stretch/exercise.ts",
+      "source_location": "L23"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_12_agent_harness_06_durable_session_stretch_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/06-durable-session-stretch/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_06_durable_session_stretch_exercise_ts",
+      "target": "exercise_resumeagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/06-durable-session-stretch/exercise.ts",
+      "source_location": "L23",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_resumeagent",
+      "callee": "gen",
+      "source_file": "exercises/12-agent-harness/06-durable-session-stretch/exercise.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "exercise_resumeagent",
+      "callee": "decide",
+      "source_file": "exercises/12-agent-harness/06-durable-session-stretch/exercise.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "exercise_resumeagent",
+      "callee": "tools[decision.name]",
+      "source_file": "exercises/12-agent-harness/06-durable-session-stretch/exercise.ts",
+      "source_location": "L33"
+    },
+    {
+      "caller_nid": "exercise_resumeagent",
+      "callee": "save",
+      "source_file": "exercises/12-agent-harness/06-durable-session-stretch/exercise.ts",
+      "source_location": "L34"
+    }
+  ]
+}

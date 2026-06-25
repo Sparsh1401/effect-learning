@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_01_foundations_03_tagged_errors_exercise_test_ts",
+      "label": "exercise.test.ts",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/03-tagged-errors/exercise.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_test_tagof",
+      "label": "tagOf()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/03-tagged-errors/exercise.test.ts",
+      "source_location": "L11"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_01_foundations_03_tagged_errors_exercise_test_ts",
+      "target": "vitest",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/03-tagged-errors/exercise.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_03_tagged_errors_exercise_test_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/03-tagged-errors/exercise.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_03_tagged_errors_exercise_test_ts",
+      "target": "exercises_01_foundations_03_tagged_errors_exercise",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/03-tagged-errors/exercise.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_03_tagged_errors_exercise_test_ts",
+      "target": "exercise_test_tagof",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/03-tagged-errors/exercise.test.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_test_tagof",
+      "callee": "runPromiseExit",
+      "source_file": "exercises/01-foundations/03-tagged-errors/exercise.test.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "exercise_test_tagof",
+      "callee": "isSuccess",
+      "source_file": "exercises/01-foundations/03-tagged-errors/exercise.test.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_test_tagof",
+      "callee": "failureOption",
+      "source_file": "exercises/01-foundations/03-tagged-errors/exercise.test.ts",
+      "source_location": "L14"
+    }
+  ]
+}

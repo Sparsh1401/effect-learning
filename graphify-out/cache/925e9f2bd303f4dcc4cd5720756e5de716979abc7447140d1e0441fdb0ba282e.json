@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_13_mcp_server_02_resource_effect_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/02-resource-effect/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_protocolerror",
+      "label": "ProtocolError",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/02-resource-effect/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_readresource",
+      "label": "readResource()",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/02-resource-effect/exercise.ts",
+      "source_location": "L11"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_13_mcp_server_02_resource_effect_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/02-resource-effect/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_13_mcp_server_02_resource_effect_exercise_ts",
+      "target": "exercise_protocolerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/02-resource-effect/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_13_mcp_server_02_resource_effect_exercise_ts",
+      "target": "exercise_readresource",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/02-resource-effect/exercise.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_readresource",
+      "callee": "succeed",
+      "source_file": "exercises/13-mcp-server/02-resource-effect/exercise.ts",
+      "source_location": "L15"
+    }
+  ]
+}

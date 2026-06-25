@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_06_level4_04_cancel_deployment_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/04-cancel-deployment/solution.ts",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_06_level4_04_cancel_deployment_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/04-cancel-deployment/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

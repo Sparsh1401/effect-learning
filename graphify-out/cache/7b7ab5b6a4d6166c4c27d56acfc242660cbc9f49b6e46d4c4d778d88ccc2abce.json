@@ -1,0 +1,37 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_07_level5_04_safe_error_surface_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/04-safe-error-surface/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_topublicerror",
+      "label": "toPublicError()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/04-safe-error-surface/exercise.ts",
+      "source_location": "L6"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_07_level5_04_safe_error_surface_exercise_ts",
+      "target": "exercise_topublicerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/04-safe-error-surface/exercise.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_topublicerror",
+      "callee": "String",
+      "source_file": "exercises/07-level5/04-safe-error-surface/exercise.ts",
+      "source_location": "L10"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_11_effect_ai_lalph_03_deferred_handoff_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_makechoosetasktool",
+      "label": "makeChooseTaskTool()",
+      "file_type": "code",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/exercise.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "exercise_orchestrate",
+      "label": "orchestrate()",
+      "file_type": "code",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/exercise.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_11_effect_ai_lalph_03_deferred_handoff_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_11_effect_ai_lalph_03_deferred_handoff_exercise_ts",
+      "target": "exercise_makechoosetasktool",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/exercise.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_11_effect_ai_lalph_03_deferred_handoff_exercise_ts",
+      "target": "exercise_orchestrate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/exercise.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_orchestrate",
+      "callee": "succeed",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/exercise.ts",
+      "source_location": "L17"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "nodes": [
+    {
+      "id": "src_platform_level_1_domain_errors_ts",
+      "label": "errors.ts",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "errors_projectnotfound",
+      "label": "ProjectNotFound",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "errors_deploymentnotfound",
+      "label": "DeploymentNotFound",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "errors_invalidtransition",
+      "label": "InvalidTransition",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "errors_buildfailed",
+      "label": "BuildFailed",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_platform_level_1_domain_errors_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_domain_errors_ts",
+      "target": "src_platform_level_1_domain_deployment_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_domain_errors_ts",
+      "target": "errors_projectnotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_domain_errors_ts",
+      "target": "errors_deploymentnotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_domain_errors_ts",
+      "target": "errors_invalidtransition",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_domain_errors_ts",
+      "target": "errors_buildfailed",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/errors.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

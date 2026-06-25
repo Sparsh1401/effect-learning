@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_09_distributed_actors_03_graceful_stop_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/09-distributed-actors/03-graceful-stop/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_actorstopped",
+      "label": "ActorStopped",
+      "file_type": "code",
+      "source_file": "exercises/09-distributed-actors/03-graceful-stop/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_makestoppableactor",
+      "label": "makeStoppableActor()",
+      "file_type": "code",
+      "source_file": "exercises/09-distributed-actors/03-graceful-stop/exercise.ts",
+      "source_location": "L11"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_09_distributed_actors_03_graceful_stop_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/09-distributed-actors/03-graceful-stop/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_09_distributed_actors_03_graceful_stop_exercise_ts",
+      "target": "exercise_actorstopped",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/09-distributed-actors/03-graceful-stop/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_09_distributed_actors_03_graceful_stop_exercise_ts",
+      "target": "exercise_makestoppableactor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/09-distributed-actors/03-graceful-stop/exercise.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_makestoppableactor",
+      "callee": "gen",
+      "source_file": "exercises/09-distributed-actors/03-graceful-stop/exercise.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "exercise_makestoppableactor",
+      "callee": "make",
+      "source_file": "exercises/09-distributed-actors/03-graceful-stop/exercise.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_makestoppableactor",
+      "callee": "set",
+      "source_file": "exercises/09-distributed-actors/03-graceful-stop/exercise.ts",
+      "source_location": "L17"
+    }
+  ]
+}

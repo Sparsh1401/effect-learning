@@ -1,0 +1,209 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_07_level5_05_signed_url_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_signatureexpired",
+      "label": "SignatureExpired",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "solution_invalidsignature",
+      "label": "InvalidSignature",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "solution_signature",
+      "label": "signature()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "solution_signartifacturl",
+      "label": "signArtifactUrl()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "solution_verifyartifacturl",
+      "label": "verifyArtifactUrl()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L28"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_07_level5_05_signed_url_solution_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_solution_ts",
+      "target": "solution_signatureexpired",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_solution_ts",
+      "target": "solution_invalidsignature",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_solution_ts",
+      "target": "solution_signature",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_solution_ts",
+      "target": "solution_signartifacturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_solution_ts",
+      "target": "solution_verifyartifacturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "solution_signartifacturl",
+      "target": "solution_signature",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    },
+    {
+      "source": "solution_verifyartifacturl",
+      "target": "solution_signature",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L39",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_signature",
+      "callee": "digest",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "solution_signature",
+      "callee": "update",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "solution_signature",
+      "callee": "createHash",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "solution_signartifacturl",
+      "callee": "encodeURIComponent",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "solution_verifyartifacturl",
+      "callee": "decodeURIComponent",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "solution_verifyartifacturl",
+      "callee": "replace",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "solution_verifyartifacturl",
+      "callee": "Number",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "solution_verifyartifacturl",
+      "callee": "get",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L35"
+    },
+    {
+      "caller_nid": "solution_verifyartifacturl",
+      "callee": "isFinite",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "solution_verifyartifacturl",
+      "callee": "fail",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "solution_verifyartifacturl",
+      "callee": "get",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L40"
+    },
+    {
+      "caller_nid": "solution_verifyartifacturl",
+      "callee": "succeed",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "solution_verifyartifacturl",
+      "callee": "fail",
+      "source_file": "exercises/07-level5/05-signed-url/solution.ts",
+      "source_location": "L43"
+    }
+  ]
+}

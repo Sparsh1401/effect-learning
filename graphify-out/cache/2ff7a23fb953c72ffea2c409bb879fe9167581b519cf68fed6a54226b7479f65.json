@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_02_services_and_layers_05_scope_resource_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/02-services-and-layers/05-scope-resource/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_tracked",
+      "label": "tracked()",
+      "file_type": "code",
+      "source_file": "exercises/02-services-and-layers/05-scope-resource/exercise.ts",
+      "source_location": "L6"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_02_services_and_layers_05_scope_resource_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/02-services-and-layers/05-scope-resource/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_02_services_and_layers_05_scope_resource_exercise_ts",
+      "target": "exercise_tracked",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/02-services-and-layers/05-scope-resource/exercise.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_tracked",
+      "callee": "succeed",
+      "source_file": "exercises/02-services-and-layers/05-scope-resource/exercise.ts",
+      "source_location": "L7"
+    }
+  ]
+}

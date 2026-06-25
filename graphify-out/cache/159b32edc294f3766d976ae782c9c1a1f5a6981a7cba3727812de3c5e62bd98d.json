@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_01_foundations_07_debug_broken_retry_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_paymentgatewaytimeout",
+      "label": "PaymentGatewayTimeout",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_carddeclined",
+      "label": "CardDeclined",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "solution_makecharger",
+      "label": "makeCharger()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "solution_safecharge",
+      "label": "safeCharge()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_01_foundations_07_debug_broken_retry_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_07_debug_broken_retry_solution_ts",
+      "target": "solution_paymentgatewaytimeout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_07_debug_broken_retry_solution_ts",
+      "target": "solution_carddeclined",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_07_debug_broken_retry_solution_ts",
+      "target": "solution_makecharger",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_07_debug_broken_retry_solution_ts",
+      "target": "solution_safecharge",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_makecharger",
+      "callee": "gen",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "solution_makecharger",
+      "callee": "make",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "solution_safecharge",
+      "callee": "retry",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L42"
+    },
+    {
+      "caller_nid": "solution_safecharge",
+      "callee": "charge",
+      "source_file": "exercises/01-foundations/07-debug-broken-retry/solution.ts",
+      "source_location": "L42"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_12_agent_harness_04_sandbox_finalizer_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/04-sandbox-finalizer/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_withsandbox",
+      "label": "withSandbox()",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/04-sandbox-finalizer/solution.ts",
+      "source_location": "L5"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_12_agent_harness_04_sandbox_finalizer_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/04-sandbox-finalizer/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_04_sandbox_finalizer_solution_ts",
+      "target": "solution_withsandbox",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/04-sandbox-finalizer/solution.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_withsandbox",
+      "callee": "pipe",
+      "source_file": "exercises/12-agent-harness/04-sandbox-finalizer/solution.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "solution_withsandbox",
+      "callee": "acquireRelease",
+      "source_file": "exercises/12-agent-harness/04-sandbox-finalizer/solution.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "solution_withsandbox",
+      "callee": "update",
+      "source_file": "exercises/12-agent-harness/04-sandbox-finalizer/solution.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "solution_withsandbox",
+      "callee": "zipRight",
+      "source_file": "exercises/12-agent-harness/04-sandbox-finalizer/solution.ts",
+      "source_location": "L12"
+    }
+  ]
+}

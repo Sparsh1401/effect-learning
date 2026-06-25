@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_13_mcp_server_03_stderr_discipline_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/03-stderr-discipline/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_writelog",
+      "label": "writeLog()",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/03-stderr-discipline/exercise.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_13_mcp_server_03_stderr_discipline_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/03-stderr-discipline/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_13_mcp_server_03_stderr_discipline_exercise_ts",
+      "target": "exercise_writelog",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/03-stderr-discipline/exercise.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_writelog",
+      "callee": "update",
+      "source_file": "exercises/13-mcp-server/03-stderr-discipline/exercise.ts",
+      "source_location": "L16"
+    }
+  ]
+}

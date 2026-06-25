@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_06_level4_05_dead_letter_queue_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_transient",
+      "label": "Transient",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_fatal",
+      "label": "Fatal",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/exercise.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "exercise_processjob",
+      "label": "processJob()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/exercise.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_06_level4_05_dead_letter_queue_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_05_dead_letter_queue_exercise_ts",
+      "target": "exercise_transient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_05_dead_letter_queue_exercise_ts",
+      "target": "exercise_fatal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/exercise.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_05_dead_letter_queue_exercise_ts",
+      "target": "exercise_processjob",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/exercise.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_processjob",
+      "callee": "retry",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/exercise.ts",
+      "source_location": "L20"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_07_level5_03_tenant_isolation_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_forbidden",
+      "label": "Forbidden",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "exercise_deploymentnotfound",
+      "label": "DeploymentNotFound",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "exercise_tenantrepo",
+      "label": "TenantRepo",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "exercise_getdeploymentfororg",
+      "label": "getDeploymentForOrg()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L30"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_07_level5_03_tenant_isolation_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_03_tenant_isolation_exercise_ts",
+      "target": "exercise_forbidden",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_03_tenant_isolation_exercise_ts",
+      "target": "exercise_deploymentnotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_03_tenant_isolation_exercise_ts",
+      "target": "exercise_tenantrepo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_03_tenant_isolation_exercise_ts",
+      "target": "exercise_getdeploymentfororg",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L30",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_getdeploymentfororg",
+      "callee": "gen",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L34"
+    },
+    {
+      "caller_nid": "exercise_getdeploymentfororg",
+      "callee": "findById",
+      "source_file": "exercises/07-level5/03-tenant-isolation/exercise.ts",
+      "source_location": "L36"
+    }
+  ]
+}

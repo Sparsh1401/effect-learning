@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_06_level4_02_safe_retry_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_storagetransient",
+      "label": "StorageTransient",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_unauthorized",
+      "label": "Unauthorized",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "solution_quotaexceeded",
+      "label": "QuotaExceeded",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "solution_retryupload",
+      "label": "retryUpload()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L11"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_06_level4_02_safe_retry_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_02_safe_retry_solution_ts",
+      "target": "solution_storagetransient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_02_safe_retry_solution_ts",
+      "target": "solution_unauthorized",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_02_safe_retry_solution_ts",
+      "target": "solution_quotaexceeded",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_02_safe_retry_solution_ts",
+      "target": "solution_retryupload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_retryupload",
+      "callee": "retry",
+      "source_file": "exercises/06-level4/02-safe-retry/solution.ts",
+      "source_location": "L14"
+    }
+  ]
+}

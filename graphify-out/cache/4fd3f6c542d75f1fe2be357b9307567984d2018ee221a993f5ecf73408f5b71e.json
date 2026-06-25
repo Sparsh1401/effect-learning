@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_01_foundations_04_catch_and_recover_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_transient",
+      "label": "Transient",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_fatal",
+      "label": "Fatal",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "exercise_risky",
+      "label": "risky()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "exercise_handle",
+      "label": "handle()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L15"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_01_foundations_04_catch_and_recover_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_04_catch_and_recover_exercise_ts",
+      "target": "exercise_transient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_04_catch_and_recover_exercise_ts",
+      "target": "exercise_fatal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_04_catch_and_recover_exercise_ts",
+      "target": "exercise_risky",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_04_catch_and_recover_exercise_ts",
+      "target": "exercise_handle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_risky",
+      "callee": "fail",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "exercise_risky",
+      "callee": "fail",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "exercise_risky",
+      "callee": "succeed",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "exercise_handle",
+      "callee": "succeed",
+      "source_file": "exercises/01-foundations/04-catch-and-recover/exercise.ts",
+      "source_location": "L16"
+    }
+  ]
+}

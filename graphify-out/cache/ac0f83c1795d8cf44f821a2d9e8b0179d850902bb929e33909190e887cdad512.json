@@ -1,0 +1,197 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_07_level5_05_signed_url_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_signatureexpired",
+      "label": "SignatureExpired",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "exercise_invalidsignature",
+      "label": "InvalidSignature",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "exercise_signature",
+      "label": "signature()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "exercise_signartifacturl",
+      "label": "signArtifactUrl()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "exercise_verifyartifacturl",
+      "label": "verifyArtifactUrl()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_07_level5_05_signed_url_exercise_ts",
+      "target": "node_crypto",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_exercise_ts",
+      "target": "exercise_signatureexpired",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_exercise_ts",
+      "target": "exercise_invalidsignature",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_exercise_ts",
+      "target": "exercise_signature",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_exercise_ts",
+      "target": "exercise_signartifacturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_05_signed_url_exercise_ts",
+      "target": "exercise_verifyartifacturl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "exercise_signartifacturl",
+      "target": "exercise_signature",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "exercise_verifyartifacturl",
+      "target": "exercise_signature",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L24",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_signature",
+      "callee": "digest",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "exercise_signature",
+      "callee": "update",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "exercise_signature",
+      "callee": "createHash",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L8"
+    },
+    {
+      "caller_nid": "exercise_signartifacturl",
+      "callee": "encodeURIComponent",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_verifyartifacturl",
+      "callee": "decodeURIComponent",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "exercise_verifyartifacturl",
+      "callee": "replace",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "exercise_verifyartifacturl",
+      "callee": "Number",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "exercise_verifyartifacturl",
+      "callee": "get",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "exercise_verifyartifacturl",
+      "callee": "get",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "exercise_verifyartifacturl",
+      "callee": "succeed",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "exercise_verifyartifacturl",
+      "callee": "fail",
+      "source_file": "exercises/07-level5/05-signed-url/exercise.ts",
+      "source_location": "L28"
+    }
+  ]
+}

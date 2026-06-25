@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_13_mcp_server_04_cached_tool_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/04-cached-tool/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_toolfailed",
+      "label": "ToolFailed",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/04-cached-tool/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_makecachedtool",
+      "label": "makeCachedTool()",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/04-cached-tool/solution.ts",
+      "source_location": "L19"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_13_mcp_server_04_cached_tool_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/04-cached-tool/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_13_mcp_server_04_cached_tool_solution_ts",
+      "target": "solution_toolfailed",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/04-cached-tool/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_13_mcp_server_04_cached_tool_solution_ts",
+      "target": "solution_makecachedtool",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/04-cached-tool/solution.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_makecachedtool",
+      "callee": "gen",
+      "source_file": "exercises/13-mcp-server/04-cached-tool/solution.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "solution_makecachedtool",
+      "callee": "make",
+      "source_file": "exercises/13-mcp-server/04-cached-tool/solution.ts",
+      "source_location": "L25"
+    },
+    {
+      "caller_nid": "solution_makecachedtool",
+      "callee": "empty",
+      "source_file": "exercises/13-mcp-server/04-cached-tool/solution.ts",
+      "source_location": "L25"
+    }
+  ]
+}

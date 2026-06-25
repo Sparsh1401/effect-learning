@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_09_distributed_actors_01_mini_actor_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/09-distributed-actors/01-mini-actor/exercise.ts",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_09_distributed_actors_01_mini_actor_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/09-distributed-actors/01-mini-actor/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

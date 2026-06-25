@@ -1,0 +1,86 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_06_level4_06_live_tail_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_publish",
+      "label": "publish()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "solution_tail",
+      "label": "tail()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_06_level4_06_live_tail_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_06_live_tail_solution_ts",
+      "target": "solution_publish",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_06_live_tail_solution_ts",
+      "target": "solution_tail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_publish",
+      "callee": "pipe",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "solution_publish",
+      "callee": "offer",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "solution_tail",
+      "callee": "pipe",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "solution_tail",
+      "callee": "fromQueue",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "solution_tail",
+      "callee": "takeUntil",
+      "source_file": "exercises/06-level4/06-live-tail/solution.ts",
+      "source_location": "L21"
+    }
+  ]
+}

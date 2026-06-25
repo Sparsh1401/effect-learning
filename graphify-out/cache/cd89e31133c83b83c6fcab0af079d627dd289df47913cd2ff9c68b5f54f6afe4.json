@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_07_level5_06_trace_deployment_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_traceddeploy",
+      "label": "tracedDeploy()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_07_level5_06_trace_deployment_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_06_trace_deployment_exercise_ts",
+      "target": "exercise_traceddeploy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_traceddeploy",
+      "callee": "pipe",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "exercise_traceddeploy",
+      "callee": "gen",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "exercise_traceddeploy",
+      "callee": "isSome",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "exercise_traceddeploy",
+      "callee": "withSpan",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L20"
+    },
+    {
+      "caller_nid": "exercise_traceddeploy",
+      "callee": "pipe",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "exercise_traceddeploy",
+      "callee": "gen",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "exercise_traceddeploy",
+      "callee": "get",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L28"
+    },
+    {
+      "caller_nid": "exercise_traceddeploy",
+      "callee": "withSpan",
+      "source_file": "exercises/07-level5/06-trace-deployment/exercise.ts",
+      "source_location": "L31"
+    }
+  ]
+}

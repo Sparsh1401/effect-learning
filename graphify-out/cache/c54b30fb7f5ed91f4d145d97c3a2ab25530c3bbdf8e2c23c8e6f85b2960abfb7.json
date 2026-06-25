@@ -1,0 +1,106 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_04_level2_02_usecase_service_exercise_test_ts",
+      "label": "exercise.test.ts",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_test_makefakes",
+      "label": "makeFakes()",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_04_level2_02_usecase_service_exercise_test_ts",
+      "target": "vitest",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_02_usecase_service_exercise_test_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_02_usecase_service_exercise_test_ts",
+      "target": "exercises_04_level2_02_usecase_service_exercise",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_02_usecase_service_exercise_test_ts",
+      "target": "exercise_test_makefakes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_test_makefakes",
+      "callee": "gen",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "exercise_test_makefakes",
+      "callee": "make",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "exercise_test_makefakes",
+      "callee": "make",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_test_makefakes",
+      "callee": "succeed",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "exercise_test_makefakes",
+      "callee": "succeed",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "exercise_test_makefakes",
+      "callee": "succeed",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "exercise_test_makefakes",
+      "callee": "succeed",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "exercise_test_makefakes",
+      "callee": "mergeAll",
+      "source_file": "exercises/04-level2/02-usecase-service/exercise.test.ts",
+      "source_location": "L22"
+    }
+  ]
+}

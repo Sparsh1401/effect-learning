@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_06_level4_01_semaphore_cap_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/01-semaphore-cap/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_makebuildrunner",
+      "label": "makeBuildRunner()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/01-semaphore-cap/exercise.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_06_level4_01_semaphore_cap_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/01-semaphore-cap/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_01_semaphore_cap_exercise_ts",
+      "target": "exercise_makebuildrunner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/01-semaphore-cap/exercise.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_makebuildrunner",
+      "callee": "gen",
+      "source_file": "exercises/06-level4/01-semaphore-cap/exercise.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "exercise_makebuildrunner",
+      "callee": "make",
+      "source_file": "exercises/06-level4/01-semaphore-cap/exercise.ts",
+      "source_location": "L15"
+    }
+  ]
+}

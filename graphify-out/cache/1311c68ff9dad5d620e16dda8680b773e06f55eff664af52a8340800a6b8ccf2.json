@@ -1,0 +1,123 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_10_alchemy_iac_01_reused_runtime_handler_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_invocationservice",
+      "label": "InvocationService",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "solution_applive",
+      "label": "AppLive()",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "solution_makehandler",
+      "label": "makeHandler()",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L28"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_10_alchemy_iac_01_reused_runtime_handler_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_01_reused_runtime_handler_solution_ts",
+      "target": "solution_invocationservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_01_reused_runtime_handler_solution_ts",
+      "target": "solution_applive",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_01_reused_runtime_handler_solution_ts",
+      "target": "solution_makehandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "solution_makehandler",
+      "target": "solution_applive",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_applive",
+      "callee": "scoped",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "solution_applive",
+      "callee": "acquireRelease",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "solution_applive",
+      "callee": "pipe",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "solution_applive",
+      "callee": "update",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "solution_applive",
+      "callee": "as",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "solution_applive",
+      "callee": "of",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "solution_makehandler",
+      "callee": "make",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/solution.ts",
+      "source_location": "L29"
+    }
+  ]
+}

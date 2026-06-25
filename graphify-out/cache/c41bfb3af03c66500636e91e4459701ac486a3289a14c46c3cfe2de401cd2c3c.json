@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_05_level3_01_idempotent_create_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/05-level3/01-idempotent-create/exercise.ts",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_05_level3_01_idempotent_create_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/05-level3/01-idempotent-create/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

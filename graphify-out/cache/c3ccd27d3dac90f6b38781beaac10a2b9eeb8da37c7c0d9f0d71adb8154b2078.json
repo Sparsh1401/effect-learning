@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_06_level4_06_live_tail_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/06-live-tail/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_publish",
+      "label": "publish()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/06-live-tail/exercise.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "exercise_tail",
+      "label": "tail()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/06-live-tail/exercise.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_06_level4_06_live_tail_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/06-live-tail/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_06_live_tail_exercise_ts",
+      "target": "exercise_publish",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/06-live-tail/exercise.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_06_live_tail_exercise_ts",
+      "target": "exercise_tail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/06-live-tail/exercise.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_publish",
+      "callee": "pipe",
+      "source_file": "exercises/06-level4/06-live-tail/exercise.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "exercise_publish",
+      "callee": "offer",
+      "source_file": "exercises/06-level4/06-live-tail/exercise.ts",
+      "source_location": "L18"
+    }
+  ]
+}

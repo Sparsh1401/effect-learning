@@ -1,0 +1,108 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_10_alchemy_iac_01_reused_runtime_handler_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_invocationservice",
+      "label": "InvocationService",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "exercise_applive",
+      "label": "AppLive()",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "exercise_makehandler",
+      "label": "makeHandler()",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L25"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_10_alchemy_iac_01_reused_runtime_handler_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_01_reused_runtime_handler_exercise_ts",
+      "target": "exercise_invocationservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_01_reused_runtime_handler_exercise_ts",
+      "target": "exercise_applive",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_01_reused_runtime_handler_exercise_ts",
+      "target": "exercise_makehandler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_applive",
+      "callee": "scoped",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "exercise_applive",
+      "callee": "acquireRelease",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_applive",
+      "callee": "pipe",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "exercise_applive",
+      "callee": "update",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "exercise_applive",
+      "callee": "as",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "exercise_applive",
+      "callee": "of",
+      "source_file": "exercises/10-alchemy-iac/01-reused-runtime-handler/exercise.ts",
+      "source_location": "L16"
+    }
+  ]
+}

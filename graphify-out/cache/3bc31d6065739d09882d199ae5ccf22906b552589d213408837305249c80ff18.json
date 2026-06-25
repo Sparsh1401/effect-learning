@@ -1,0 +1,145 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_01_foundations_05_gen_vs_pipe_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_getuser",
+      "label": "getUser()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_getorders",
+      "label": "getOrders()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "solution_summarygen",
+      "label": "summaryGen()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "solution_summarypipe",
+      "label": "summaryPipe()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_01_foundations_05_gen_vs_pipe_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_05_gen_vs_pipe_solution_ts",
+      "target": "solution_getuser",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_05_gen_vs_pipe_solution_ts",
+      "target": "solution_getorders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_05_gen_vs_pipe_solution_ts",
+      "target": "solution_summarygen",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_05_gen_vs_pipe_solution_ts",
+      "target": "solution_summarypipe",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "solution_summarygen",
+      "target": "solution_getuser",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "solution_summarygen",
+      "target": "solution_getorders",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "solution_summarypipe",
+      "target": "solution_getuser",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_getuser",
+      "callee": "succeed",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L4"
+    },
+    {
+      "caller_nid": "solution_getorders",
+      "callee": "succeed",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L6"
+    },
+    {
+      "caller_nid": "solution_summarygen",
+      "callee": "gen",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "solution_summarypipe",
+      "callee": "pipe",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "solution_summarypipe",
+      "callee": "flatMap",
+      "source_file": "exercises/01-foundations/05-gen-vs-pipe/solution.ts",
+      "source_location": "L22"
+    }
+  ]
+}

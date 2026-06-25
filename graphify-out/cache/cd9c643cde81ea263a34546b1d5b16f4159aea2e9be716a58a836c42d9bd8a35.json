@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_08_rpc_managed_runtime_01_define_and_serve_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/01-define-and-serve/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_projectnotfound",
+      "label": "ProjectNotFound",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/01-define-and-serve/solution.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "solution_makedirectclient",
+      "label": "makeDirectClient()",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/01-define-and-serve/solution.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "solution_makehandlers",
+      "label": "makeHandlers()",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/01-define-and-serve/solution.ts",
+      "source_location": "L20"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_08_rpc_managed_runtime_01_define_and_serve_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/01-define-and-serve/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_01_define_and_serve_solution_ts",
+      "target": "solution_projectnotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/01-define-and-serve/solution.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_01_define_and_serve_solution_ts",
+      "target": "solution_makedirectclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/01-define-and-serve/solution.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_01_define_and_serve_solution_ts",
+      "target": "solution_makehandlers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/01-define-and-serve/solution.ts",
+      "source_location": "L20",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

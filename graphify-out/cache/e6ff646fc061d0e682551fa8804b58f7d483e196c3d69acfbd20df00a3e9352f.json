@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_02_services_and_layers_04_swap_test_layer_exercise_test_ts",
+      "label": "exercise.test.ts",
+      "file_type": "code",
+      "source_file": "exercises/02-services-and-layers/04-swap-test-layer/exercise.test.ts",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_02_services_and_layers_04_swap_test_layer_exercise_test_ts",
+      "target": "vitest",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/02-services-and-layers/04-swap-test-layer/exercise.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_02_services_and_layers_04_swap_test_layer_exercise_test_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/02-services-and-layers/04-swap-test-layer/exercise.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_02_services_and_layers_04_swap_test_layer_exercise_test_ts",
+      "target": "exercises_02_services_and_layers_04_swap_test_layer_exercise",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/02-services-and-layers/04-swap-test-layer/exercise.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

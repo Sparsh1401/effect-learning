@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_10_alchemy_iac_03_bindings_to_layers_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_dbbinding",
+      "label": "DbBinding",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_queuebinding",
+      "label": "QueueBinding",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "solution_bucketbinding",
+      "label": "BucketBinding",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "solution_makeapplayer",
+      "label": "makeAppLayer()",
+      "file_type": "code",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_10_alchemy_iac_03_bindings_to_layers_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_03_bindings_to_layers_solution_ts",
+      "target": "solution_dbbinding",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_03_bindings_to_layers_solution_ts",
+      "target": "solution_queuebinding",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_03_bindings_to_layers_solution_ts",
+      "target": "solution_bucketbinding",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_10_alchemy_iac_03_bindings_to_layers_solution_ts",
+      "target": "solution_makeapplayer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_makeapplayer",
+      "callee": "mergeAll",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "solution_makeapplayer",
+      "callee": "succeed",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "solution_makeapplayer",
+      "callee": "succeed",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "solution_makeapplayer",
+      "callee": "succeed",
+      "source_file": "exercises/10-alchemy-iac/03-bindings-to-layers/solution.ts",
+      "source_location": "L17"
+    }
+  ]
+}

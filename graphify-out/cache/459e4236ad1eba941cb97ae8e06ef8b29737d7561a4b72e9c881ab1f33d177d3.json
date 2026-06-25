@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_11_effect_ai_lalph_02_budgeted_run_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/11-effect-ai-lalph/02-budgeted-run/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_budgetexceeded",
+      "label": "BudgetExceeded",
+      "file_type": "code",
+      "source_file": "exercises/11-effect-ai-lalph/02-budgeted-run/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_runbudgeted",
+      "label": "runBudgeted()",
+      "file_type": "code",
+      "source_file": "exercises/11-effect-ai-lalph/02-budgeted-run/solution.ts",
+      "source_location": "L19"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_11_effect_ai_lalph_02_budgeted_run_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/11-effect-ai-lalph/02-budgeted-run/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_11_effect_ai_lalph_02_budgeted_run_solution_ts",
+      "target": "solution_budgetexceeded",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/11-effect-ai-lalph/02-budgeted-run/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_11_effect_ai_lalph_02_budgeted_run_solution_ts",
+      "target": "solution_runbudgeted",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/11-effect-ai-lalph/02-budgeted-run/solution.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_runbudgeted",
+      "callee": "loop",
+      "source_file": "exercises/11-effect-ai-lalph/02-budgeted-run/solution.ts",
+      "source_location": "L43"
+    }
+  ]
+}

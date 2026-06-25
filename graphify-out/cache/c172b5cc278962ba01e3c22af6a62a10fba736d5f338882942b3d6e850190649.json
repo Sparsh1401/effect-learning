@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_12_agent_harness_02_tool_validation_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/02-tool-validation/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_toolerror",
+      "label": "ToolError",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/02-tool-validation/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_maketoolregistry",
+      "label": "makeToolRegistry()",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/02-tool-validation/exercise.ts",
+      "source_location": "L12"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_12_agent_harness_02_tool_validation_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/02-tool-validation/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_02_tool_validation_exercise_ts",
+      "target": "exercise_toolerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/02-tool-validation/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_02_tool_validation_exercise_ts",
+      "target": "exercise_maketoolregistry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/02-tool-validation/exercise.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

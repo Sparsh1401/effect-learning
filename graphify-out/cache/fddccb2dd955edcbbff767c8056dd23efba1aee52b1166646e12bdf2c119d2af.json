@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_01_foundations_02_pure_to_effect_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_jsonparseerror",
+      "label": "JsonParseError",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_lookupfailed",
+      "label": "LookupFailed",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "exercise_usernotfound",
+      "label": "UserNotFound",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "exercise_lookup",
+      "label": "lookup()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "exercise_parsejson",
+      "label": "parseJson()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L17"
+    },
+    {
+      "id": "exercise_fetchusername",
+      "label": "fetchUserName()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L21"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_01_foundations_02_pure_to_effect_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_02_pure_to_effect_exercise_ts",
+      "target": "exercise_jsonparseerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_02_pure_to_effect_exercise_ts",
+      "target": "exercise_lookupfailed",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_02_pure_to_effect_exercise_ts",
+      "target": "exercise_usernotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_02_pure_to_effect_exercise_ts",
+      "target": "exercise_lookup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_02_pure_to_effect_exercise_ts",
+      "target": "exercise_parsejson",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_02_pure_to_effect_exercise_ts",
+      "target": "exercise_fetchusername",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_lookup",
+      "callee": "reject",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "exercise_lookup",
+      "callee": "resolve",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L12"
+    },
+    {
+      "caller_nid": "exercise_lookup",
+      "callee": "resolve",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_parsejson",
+      "callee": "succeed",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "exercise_fetchusername",
+      "callee": "succeed",
+      "source_file": "exercises/01-foundations/02-pure-to-effect/exercise.ts",
+      "source_location": "L24"
+    }
+  ]
+}

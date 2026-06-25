@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_13_mcp_server_01_hello_tool_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_protocolerror",
+      "label": "ProtocolError",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_isaddinput",
+      "label": "isAddInput()",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L12"
+    },
+    {
+      "id": "solution_addtool",
+      "label": "addTool()",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L18"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_13_mcp_server_01_hello_tool_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_13_mcp_server_01_hello_tool_solution_ts",
+      "target": "solution_protocolerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_13_mcp_server_01_hello_tool_solution_ts",
+      "target": "solution_isaddinput",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_13_mcp_server_01_hello_tool_solution_ts",
+      "target": "solution_addtool",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "solution_addtool",
+      "target": "solution_isaddinput",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_addtool",
+      "callee": "succeed",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "solution_addtool",
+      "callee": "fail",
+      "source_file": "exercises/13-mcp-server/01-hello-tool/solution.ts",
+      "source_location": "L23"
+    }
+  ]
+}

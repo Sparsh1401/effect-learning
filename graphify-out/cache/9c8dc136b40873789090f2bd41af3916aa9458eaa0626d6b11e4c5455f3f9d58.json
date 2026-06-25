@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_01_foundations_03_tagged_errors_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_projectnotfound",
+      "label": "ProjectNotFound",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_quotaexceeded",
+      "label": "QuotaExceeded",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "solution_nametaken",
+      "label": "NameTaken",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "solution_createdeployment",
+      "label": "createDeployment()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L25"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_01_foundations_03_tagged_errors_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_03_tagged_errors_solution_ts",
+      "target": "solution_projectnotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_03_tagged_errors_solution_ts",
+      "target": "solution_quotaexceeded",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_03_tagged_errors_solution_ts",
+      "target": "solution_nametaken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_03_tagged_errors_solution_ts",
+      "target": "solution_createdeployment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "gen",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L29"
+    },
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "has",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L30"
+    },
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "fail",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L31"
+    },
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "fail",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L37"
+    },
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "has",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "solution_createdeployment",
+      "callee": "fail",
+      "source_file": "exercises/01-foundations/03-tagged-errors/solution.ts",
+      "source_location": "L42"
+    }
+  ]
+}

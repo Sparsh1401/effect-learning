@@ -1,0 +1,95 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_11_effect_ai_lalph_03_deferred_handoff_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_makechoosetasktool",
+      "label": "makeChooseTaskTool()",
+      "file_type": "code",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "solution_orchestrate",
+      "label": "orchestrate()",
+      "file_type": "code",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L13"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_11_effect_ai_lalph_03_deferred_handoff_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_11_effect_ai_lalph_03_deferred_handoff_solution_ts",
+      "target": "solution_makechoosetasktool",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_11_effect_ai_lalph_03_deferred_handoff_solution_ts",
+      "target": "solution_orchestrate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "solution_orchestrate",
+      "target": "solution_makechoosetasktool",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_orchestrate",
+      "callee": "gen",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "solution_orchestrate",
+      "callee": "make",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "solution_orchestrate",
+      "callee": "fork",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "solution_orchestrate",
+      "callee": "agent",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "solution_orchestrate",
+      "callee": "await",
+      "source_file": "exercises/11-effect-ai-lalph/03-deferred-handoff/solution.ts",
+      "source_location": "L20"
+    }
+  ]
+}

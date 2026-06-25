@@ -1,0 +1,129 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_08_rpc_managed_runtime_04_managed_runtime_lifecycle_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_resource",
+      "label": "Resource",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "solution_resourcelive",
+      "label": "ResourceLive()",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "solution_makeappruntime",
+      "label": "makeAppRuntime()",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L25"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_08_rpc_managed_runtime_04_managed_runtime_lifecycle_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_04_managed_runtime_lifecycle_solution_ts",
+      "target": "solution_resource",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_04_managed_runtime_lifecycle_solution_ts",
+      "target": "solution_resourcelive",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_04_managed_runtime_lifecycle_solution_ts",
+      "target": "solution_makeappruntime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "solution_makeappruntime",
+      "target": "solution_resourcelive",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_resourcelive",
+      "callee": "scoped",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "solution_resourcelive",
+      "callee": "acquireRelease",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "solution_resourcelive",
+      "callee": "pipe",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "solution_resourcelive",
+      "callee": "update",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L14"
+    },
+    {
+      "caller_nid": "solution_resourcelive",
+      "callee": "as",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "solution_resourcelive",
+      "callee": "of",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L16"
+    },
+    {
+      "caller_nid": "solution_resourcelive",
+      "callee": "update",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L17"
+    },
+    {
+      "caller_nid": "solution_makeappruntime",
+      "callee": "make",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/solution.ts",
+      "source_location": "L26"
+    }
+  ]
+}

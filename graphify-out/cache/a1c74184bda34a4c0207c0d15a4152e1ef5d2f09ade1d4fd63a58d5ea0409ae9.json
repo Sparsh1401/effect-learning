@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {
+      "id": "src_platform_level_1_main_ts",
+      "label": "main.ts",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/main.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "main_shutdown",
+      "label": "shutdown()",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/main.ts",
+      "source_location": "L45"
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_platform_level_1_main_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/main.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_main_ts",
+      "target": "src_platform_level_1_services_deployment_service_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/main.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_main_ts",
+      "target": "src_platform_level_1_http_routes_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/main.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_main_ts",
+      "target": "main_shutdown",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/main.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "main_shutdown",
+      "callee": "finally",
+      "source_file": "src/platform/level-1/main.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "main_shutdown",
+      "callee": "runPromise",
+      "source_file": "src/platform/level-1/main.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "main_shutdown",
+      "callee": "interrupt",
+      "source_file": "src/platform/level-1/main.ts",
+      "source_location": "L46"
+    }
+  ]
+}

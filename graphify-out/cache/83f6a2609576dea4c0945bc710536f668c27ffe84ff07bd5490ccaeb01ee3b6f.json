@@ -1,0 +1,84 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_04_level2_01_extract_port_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/01-extract-port/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_deploymentnotfound",
+      "label": "DeploymentNotFound",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/01-extract-port/solution.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "solution_deploymentrepo",
+      "label": "DeploymentRepo",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/01-extract-port/solution.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "solution_getdeployment",
+      "label": "getDeployment()",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/01-extract-port/solution.ts",
+      "source_location": "L38"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_04_level2_01_extract_port_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/01-extract-port/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_01_extract_port_solution_ts",
+      "target": "solution_deploymentnotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/01-extract-port/solution.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_01_extract_port_solution_ts",
+      "target": "solution_deploymentrepo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/01-extract-port/solution.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_01_extract_port_solution_ts",
+      "target": "solution_getdeployment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/01-extract-port/solution.ts",
+      "source_location": "L38",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_getdeployment",
+      "callee": "gen",
+      "source_file": "exercises/04-level2/01-extract-port/solution.ts",
+      "source_location": "L41"
+    },
+    {
+      "caller_nid": "solution_getdeployment",
+      "callee": "findById",
+      "source_file": "exercises/04-level2/01-extract-port/solution.ts",
+      "source_location": "L43"
+    }
+  ]
+}

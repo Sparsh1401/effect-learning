@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_05_level3_04_atomic_transition_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/05-level3/04-atomic-transition/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_commitfailed",
+      "label": "CommitFailed",
+      "file_type": "code",
+      "source_file": "exercises/05-level3/04-atomic-transition/exercise.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "exercise_makestore",
+      "label": "makeStore()",
+      "file_type": "code",
+      "source_file": "exercises/05-level3/04-atomic-transition/exercise.ts",
+      "source_location": "L22"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_05_level3_04_atomic_transition_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/05-level3/04-atomic-transition/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_05_level3_04_atomic_transition_exercise_ts",
+      "target": "exercise_commitfailed",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/05-level3/04-atomic-transition/exercise.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_05_level3_04_atomic_transition_exercise_ts",
+      "target": "exercise_makestore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/05-level3/04-atomic-transition/exercise.ts",
+      "source_location": "L22",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_makestore",
+      "callee": "gen",
+      "source_file": "exercises/05-level3/04-atomic-transition/exercise.ts",
+      "source_location": "L23"
+    },
+    {
+      "caller_nid": "exercise_makestore",
+      "callee": "make",
+      "source_file": "exercises/05-level3/04-atomic-transition/exercise.ts",
+      "source_location": "L24"
+    },
+    {
+      "caller_nid": "exercise_makestore",
+      "callee": "get",
+      "source_file": "exercises/05-level3/04-atomic-transition/exercise.ts",
+      "source_location": "L45"
+    }
+  ]
+}

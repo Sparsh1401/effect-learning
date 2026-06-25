@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_08_rpc_managed_runtime_04_managed_runtime_lifecycle_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_resource",
+      "label": "Resource",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "exercise_resourcelive",
+      "label": "ResourceLive()",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L10"
+    },
+    {
+      "id": "exercise_makeappruntime",
+      "label": "makeAppRuntime()",
+      "file_type": "code",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L16"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_08_rpc_managed_runtime_04_managed_runtime_lifecycle_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_04_managed_runtime_lifecycle_exercise_ts",
+      "target": "exercise_resource",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_04_managed_runtime_lifecycle_exercise_ts",
+      "target": "exercise_resourcelive",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_08_rpc_managed_runtime_04_managed_runtime_lifecycle_exercise_ts",
+      "target": "exercise_makeappruntime",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "exercise_makeappruntime",
+      "target": "exercise_resourcelive",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L16",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_resourcelive",
+      "callee": "scoped",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "exercise_resourcelive",
+      "callee": "succeed",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_resourcelive",
+      "callee": "of",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_resourcelive",
+      "callee": "update",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L13"
+    },
+    {
+      "caller_nid": "exercise_makeappruntime",
+      "callee": "make",
+      "source_file": "exercises/08-rpc-managed-runtime/04-managed-runtime-lifecycle/exercise.ts",
+      "source_location": "L16"
+    }
+  ]
+}

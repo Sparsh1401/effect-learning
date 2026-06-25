@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_13_mcp_server_05_transport_swap_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/05-transport-swap/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_makeserver",
+      "label": "makeServer()",
+      "file_type": "code",
+      "source_file": "exercises/13-mcp-server/05-transport-swap/exercise.ts",
+      "source_location": "L6"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_13_mcp_server_05_transport_swap_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/05-transport-swap/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_13_mcp_server_05_transport_swap_exercise_ts",
+      "target": "exercise_makeserver",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/13-mcp-server/05-transport-swap/exercise.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

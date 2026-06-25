@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_07_level5_06_trace_deployment_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_traceddeploy",
+      "label": "tracedDeploy()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L10"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_07_level5_06_trace_deployment_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_06_trace_deployment_solution_ts",
+      "target": "solution_traceddeploy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_traceddeploy",
+      "callee": "pipe",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "solution_traceddeploy",
+      "callee": "gen",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "solution_traceddeploy",
+      "callee": "isSome",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L15"
+    },
+    {
+      "caller_nid": "solution_traceddeploy",
+      "callee": "withSpan",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "solution_traceddeploy",
+      "callee": "pipe",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "solution_traceddeploy",
+      "callee": "gen",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L21"
+    },
+    {
+      "caller_nid": "solution_traceddeploy",
+      "callee": "annotateCurrentSpan",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L22"
+    },
+    {
+      "caller_nid": "solution_traceddeploy",
+      "callee": "get",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L27"
+    },
+    {
+      "caller_nid": "solution_traceddeploy",
+      "callee": "withSpan",
+      "source_file": "exercises/07-level5/06-trace-deployment/solution.ts",
+      "source_location": "L30"
+    }
+  ]
+}

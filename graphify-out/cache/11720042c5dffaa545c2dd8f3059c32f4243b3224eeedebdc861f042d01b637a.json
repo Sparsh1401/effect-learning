@@ -1,0 +1,94 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_06_level4_02_safe_retry_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_storagetransient",
+      "label": "StorageTransient",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_unauthorized",
+      "label": "Unauthorized",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "exercise_quotaexceeded",
+      "label": "QuotaExceeded",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L5"
+    },
+    {
+      "id": "exercise_retryupload",
+      "label": "retryUpload()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_06_level4_02_safe_retry_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_02_safe_retry_exercise_ts",
+      "target": "exercise_storagetransient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_02_safe_retry_exercise_ts",
+      "target": "exercise_unauthorized",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_02_safe_retry_exercise_ts",
+      "target": "exercise_quotaexceeded",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_02_safe_retry_exercise_ts",
+      "target": "exercise_retryupload",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_retryupload",
+      "callee": "retry",
+      "source_file": "exercises/06-level4/02-safe-retry/exercise.ts",
+      "source_location": "L11"
+    }
+  ]
+}

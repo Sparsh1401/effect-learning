@@ -1,0 +1,146 @@
+{
+  "nodes": [
+    {
+      "id": "src_platform_level_1_tests_deployment_test_ts",
+      "label": "deployment.test.ts",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "deployment_test_servicewith",
+      "label": "ServiceWith()",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L35"
+    },
+    {
+      "id": "deployment_test_queueddeployment",
+      "label": "queuedDeployment()",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L45"
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_platform_level_1_tests_deployment_test_ts",
+      "target": "vitest",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_tests_deployment_test_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_tests_deployment_test_ts",
+      "target": "src_platform_level_1_tests_services_deployment_service_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_tests_deployment_test_ts",
+      "target": "src_platform_level_1_tests_domain_deployment_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_tests_deployment_test_ts",
+      "target": "src_platform_level_1_tests_domain_errors_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_tests_deployment_test_ts",
+      "target": "deployment_test_servicewith",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L35",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_tests_deployment_test_ts",
+      "target": "deployment_test_queueddeployment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L45",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "deployment_test_servicewith",
+      "callee": "pipe",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "deployment_test_servicewith",
+      "callee": "provideMerge",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "deployment_test_servicewith",
+      "callee": "mergeAll",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "deployment_test_queueddeployment",
+      "callee": "gen",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L46"
+    },
+    {
+      "caller_nid": "deployment_test_queueddeployment",
+      "callee": "createProject",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L47"
+    },
+    {
+      "caller_nid": "deployment_test_queueddeployment",
+      "callee": "makeDeployment",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "deployment_test_queueddeployment",
+      "callee": "makeDeploymentId",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "deployment_test_queueddeployment",
+      "callee": "now",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L48"
+    },
+    {
+      "caller_nid": "deployment_test_queueddeployment",
+      "callee": "put",
+      "source_file": "src/platform/level-1/tests/deployment.test.ts",
+      "source_location": "L49"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_12_agent_harness_03_step_limit_exercise_test_ts",
+      "label": "exercise.test.ts",
+      "file_type": "code",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.test.ts",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_12_agent_harness_03_step_limit_exercise_test_ts",
+      "target": "vitest",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_03_step_limit_exercise_test_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_12_agent_harness_03_step_limit_exercise_test_ts",
+      "target": "exercises_12_agent_harness_03_step_limit_exercise",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/12-agent-harness/03-step-limit/exercise.test.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

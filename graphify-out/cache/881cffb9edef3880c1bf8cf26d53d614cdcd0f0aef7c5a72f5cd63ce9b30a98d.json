@@ -1,0 +1,90 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_06_level4_05_dead_letter_queue_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_transient",
+      "label": "Transient",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_fatal",
+      "label": "Fatal",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "solution_processjob",
+      "label": "processJob()",
+      "file_type": "code",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L14"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_06_level4_05_dead_letter_queue_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_05_dead_letter_queue_solution_ts",
+      "target": "solution_transient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_05_dead_letter_queue_solution_ts",
+      "target": "solution_fatal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_06_level4_05_dead_letter_queue_solution_ts",
+      "target": "solution_processjob",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L14",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_processjob",
+      "callee": "pipe",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "solution_processjob",
+      "callee": "retry",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "solution_processjob",
+      "callee": "catchAll",
+      "source_file": "exercises/06-level4/05-dead-letter-queue/solution.ts",
+      "source_location": "L20"
+    }
+  ]
+}

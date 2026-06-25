@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_01_foundations_06_ref_counter_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_notfound",
+      "label": "NotFound",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "solution_makestore",
+      "label": "makeStore()",
+      "file_type": "code",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L17"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_01_foundations_06_ref_counter_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_06_ref_counter_solution_ts",
+      "target": "solution_notfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_01_foundations_06_ref_counter_solution_ts",
+      "target": "solution_makestore",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L17",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_makestore",
+      "callee": "gen",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L18"
+    },
+    {
+      "caller_nid": "solution_makestore",
+      "callee": "make",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "solution_makestore",
+      "callee": "empty",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L19"
+    },
+    {
+      "caller_nid": "solution_makestore",
+      "callee": "pipe",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "solution_makestore",
+      "callee": "get",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L36"
+    },
+    {
+      "caller_nid": "solution_makestore",
+      "callee": "map",
+      "source_file": "exercises/01-foundations/06-ref-counter/solution.ts",
+      "source_location": "L36"
+    }
+  ]
+}

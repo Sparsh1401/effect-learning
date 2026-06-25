@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_04_level2_01_extract_port_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/01-extract-port/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_deploymentnotfound",
+      "label": "DeploymentNotFound",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/01-extract-port/exercise.ts",
+      "source_location": "L4"
+    },
+    {
+      "id": "exercise_deploymentrepo",
+      "label": "DeploymentRepo",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/01-extract-port/exercise.ts",
+      "source_location": "L6"
+    },
+    {
+      "id": "exercise_getdeployment",
+      "label": "getDeployment()",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/01-extract-port/exercise.ts",
+      "source_location": "L21"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_04_level2_01_extract_port_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/01-extract-port/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_01_extract_port_exercise_ts",
+      "target": "exercise_deploymentnotfound",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/01-extract-port/exercise.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_01_extract_port_exercise_ts",
+      "target": "exercise_deploymentrepo",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/01-extract-port/exercise.ts",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_01_extract_port_exercise_ts",
+      "target": "exercise_getdeployment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/01-extract-port/exercise.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_getdeployment",
+      "callee": "fail",
+      "source_file": "exercises/04-level2/01-extract-port/exercise.ts",
+      "source_location": "L22"
+    }
+  ]
+}

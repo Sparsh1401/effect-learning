@@ -1,0 +1,58 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_05_level3_03_crash_recovery_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/05-level3/03-crash-recovery/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_makequeue",
+      "label": "makeQueue()",
+      "file_type": "code",
+      "source_file": "exercises/05-level3/03-crash-recovery/solution.ts",
+      "source_location": "L8"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_05_level3_03_crash_recovery_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/05-level3/03-crash-recovery/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_05_level3_03_crash_recovery_solution_ts",
+      "target": "solution_makequeue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/05-level3/03-crash-recovery/solution.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_makequeue",
+      "callee": "gen",
+      "source_file": "exercises/05-level3/03-crash-recovery/solution.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "solution_makequeue",
+      "callee": "make",
+      "source_file": "exercises/05-level3/03-crash-recovery/solution.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "solution_makequeue",
+      "callee": "set",
+      "source_file": "exercises/05-level3/03-crash-recovery/solution.ts",
+      "source_location": "L20"
+    }
+  ]
+}

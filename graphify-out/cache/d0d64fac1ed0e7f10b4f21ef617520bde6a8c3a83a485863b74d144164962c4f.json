@@ -1,0 +1,46 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_07_level5_01_metrics_core_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/01-metrics-core/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_recordbuild",
+      "label": "recordBuild()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/01-metrics-core/exercise.ts",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_07_level5_01_metrics_core_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/01-metrics-core/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_01_metrics_core_exercise_ts",
+      "target": "exercise_recordbuild",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/01-metrics-core/exercise.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "exercise_recordbuild",
+      "callee": "update",
+      "source_file": "exercises/07-level5/01-metrics-core/exercise.ts",
+      "source_location": "L11"
+    }
+  ]
+}

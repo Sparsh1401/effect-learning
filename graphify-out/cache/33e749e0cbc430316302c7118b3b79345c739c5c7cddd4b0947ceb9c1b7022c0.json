@@ -1,0 +1,172 @@
+{
+  "nodes": [
+    {
+      "id": "src_index_ts",
+      "label": "index.ts",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "index_randomnumbereffect",
+      "label": "randomNumberEffect()",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L9"
+    },
+    {
+      "id": "index_run",
+      "label": "run()",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "index_repeat",
+      "label": "repeat()",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "index_failingeffect",
+      "label": "failingEffect()",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L25"
+    },
+    {
+      "id": "index_retryeffect",
+      "label": "retryEffect()",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L36"
+    },
+    {
+      "id": "index_log",
+      "label": "log()",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L52"
+    },
+    {
+      "id": "index_andthen",
+      "label": "andThen()",
+      "file_type": "code",
+      "source_file": "src/index.ts",
+      "source_location": "L58"
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_index_ts",
+      "target": "layer",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_ts",
+      "target": "index_randomnumbereffect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_ts",
+      "target": "index_run",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_ts",
+      "target": "index_repeat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_ts",
+      "target": "index_failingeffect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_ts",
+      "target": "index_retryeffect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L36",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_ts",
+      "target": "index_log",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "src_index_ts",
+      "target": "index_andthen",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "index_run",
+      "target": "index_log",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "index_failingeffect",
+      "target": "index_log",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.ts",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "index_randomnumbereffect",
+      "callee": "random",
+      "source_file": "src/index.ts",
+      "source_location": "L9"
+    },
+    {
+      "caller_nid": "index_run",
+      "callee": "effect",
+      "source_file": "src/index.ts",
+      "source_location": "L11"
+    },
+    {
+      "caller_nid": "index_failingeffect",
+      "callee": "random",
+      "source_file": "src/index.ts",
+      "source_location": "L26"
+    }
+  ]
+}

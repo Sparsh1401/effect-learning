@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_07_level5_01_metrics_core_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/01-metrics-core/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_recordbuild",
+      "label": "recordBuild()",
+      "file_type": "code",
+      "source_file": "exercises/07-level5/01-metrics-core/solution.ts",
+      "source_location": "L9"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_07_level5_01_metrics_core_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/01-metrics-core/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_07_level5_01_metrics_core_solution_ts",
+      "target": "solution_recordbuild",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/07-level5/01-metrics-core/solution.ts",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "solution_recordbuild",
+      "callee": "pipe",
+      "source_file": "exercises/07-level5/01-metrics-core/solution.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "solution_recordbuild",
+      "callee": "increment",
+      "source_file": "exercises/07-level5/01-metrics-core/solution.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "solution_recordbuild",
+      "callee": "zipRight",
+      "source_file": "exercises/07-level5/01-metrics-core/solution.ts",
+      "source_location": "L10"
+    },
+    {
+      "caller_nid": "solution_recordbuild",
+      "callee": "update",
+      "source_file": "exercises/07-level5/01-metrics-core/solution.ts",
+      "source_location": "L10"
+    }
+  ]
+}

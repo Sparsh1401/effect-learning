@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_04_level2_03_inmemory_queue_solution_ts",
+      "label": "solution.ts",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/03-inmemory-queue/solution.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "solution_deploymentqueue",
+      "label": "DeploymentQueue",
+      "file_type": "code",
+      "source_file": "exercises/04-level2/03-inmemory-queue/solution.ts",
+      "source_location": "L3"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_04_level2_03_inmemory_queue_solution_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/03-inmemory-queue/solution.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_04_level2_03_inmemory_queue_solution_ts",
+      "target": "solution_deploymentqueue",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/04-level2/03-inmemory-queue/solution.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

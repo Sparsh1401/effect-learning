@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "id": "src_platform_level_1_domain_deployment_ts",
+      "label": "deployment.ts",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "deployment_transition",
+      "label": "transition()",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L40"
+    },
+    {
+      "id": "deployment_makeproject",
+      "label": "makeProject()",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L48"
+    },
+    {
+      "id": "deployment_makedeployment",
+      "label": "makeDeployment()",
+      "file_type": "code",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L58"
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_platform_level_1_domain_deployment_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_domain_deployment_ts",
+      "target": "src_platform_level_1_domain_errors_ts",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_domain_deployment_ts",
+      "target": "deployment_transition",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L40",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_domain_deployment_ts",
+      "target": "deployment_makeproject",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L48",
+      "weight": 1.0
+    },
+    {
+      "source": "src_platform_level_1_domain_deployment_ts",
+      "target": "deployment_makedeployment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": [
+    {
+      "caller_nid": "deployment_transition",
+      "callee": "includes",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L44"
+    },
+    {
+      "caller_nid": "deployment_transition",
+      "callee": "succeed",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L45"
+    },
+    {
+      "caller_nid": "deployment_transition",
+      "callee": "fail",
+      "source_file": "src/platform/level-1/domain/deployment.ts",
+      "source_location": "L46"
+    }
+  ]
+}

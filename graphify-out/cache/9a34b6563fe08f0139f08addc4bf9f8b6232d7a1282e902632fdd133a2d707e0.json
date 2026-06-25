@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_03_level1_01_model_domain_exercise_test_ts",
+      "label": "exercise.test.ts",
+      "file_type": "code",
+      "source_file": "exercises/03-level1/01-model-domain/exercise.test.ts",
+      "source_location": "L1"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_03_level1_01_model_domain_exercise_test_ts",
+      "target": "vitest",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/03-level1/01-model-domain/exercise.test.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_03_level1_01_model_domain_exercise_test_ts",
+      "target": "exercises_03_level1_01_model_domain_exercise",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/03-level1/01-model-domain/exercise.test.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

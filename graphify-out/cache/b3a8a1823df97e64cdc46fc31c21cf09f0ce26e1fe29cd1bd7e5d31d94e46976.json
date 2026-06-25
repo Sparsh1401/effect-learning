@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_03_level1_01_model_domain_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/03-level1/01-model-domain/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_makedeployment",
+      "label": "makeDeployment()",
+      "file_type": "code",
+      "source_file": "exercises/03-level1/01-model-domain/exercise.ts",
+      "source_location": "L21"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_03_level1_01_model_domain_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/03-level1/01-model-domain/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_03_level1_01_model_domain_exercise_ts",
+      "target": "exercise_makedeployment",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/03-level1/01-model-domain/exercise.ts",
+      "source_location": "L21",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}

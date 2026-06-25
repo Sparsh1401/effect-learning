@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "exercises_02_services_and_layers_03_layer_composition_exercise_ts",
+      "label": "exercise.ts",
+      "file_type": "code",
+      "source_file": "exercises/02-services-and-layers/03-layer-composition/exercise.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "exercise_config",
+      "label": "Config",
+      "file_type": "code",
+      "source_file": "exercises/02-services-and-layers/03-layer-composition/exercise.ts",
+      "source_location": "L3"
+    },
+    {
+      "id": "exercise_greeter",
+      "label": "Greeter",
+      "file_type": "code",
+      "source_file": "exercises/02-services-and-layers/03-layer-composition/exercise.ts",
+      "source_location": "L4"
+    }
+  ],
+  "edges": [
+    {
+      "source": "exercises_02_services_and_layers_03_layer_composition_exercise_ts",
+      "target": "effect",
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/02-services-and-layers/03-layer-composition/exercise.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_02_services_and_layers_03_layer_composition_exercise_ts",
+      "target": "exercise_config",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/02-services-and-layers/03-layer-composition/exercise.ts",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "exercises_02_services_and_layers_03_layer_composition_exercise_ts",
+      "target": "exercise_greeter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "exercises/02-services-and-layers/03-layer-composition/exercise.ts",
+      "source_location": "L4",
+      "weight": 1.0
+    }
+  ],
+  "raw_calls": []
+}
